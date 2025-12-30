@@ -1,0 +1,118 @@
+body
+{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    margin-top: 5%;
+}
+.Main
+{
+    height: 550px;
+    width: 300px;
+    border: 1px white solid;
+}
+.Answer-Screen
+{
+    height: 235px;
+    background: black;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    color: white;
+    font-size: 40px;
+    margin-right: 18px;
+    overflow-x:auto;
+    white-space: nowrap;
+    font-size: clamp(18px,5vw,32px);
+}
+
+
+.Typing-Screen
+{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-auto-rows: 60px; 
+    margin-left: 18px;
+    margin-top: 4px;
+    height: 225px;
+}
+button
+{
+    height: 50px;
+    width: 50px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 18px;
+    color: rgb(39, 196, 240) ;
+    background-color: rgb(33, 54, 62);
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+button
+{
+    user-select: none;
+}
+
+button:hover
+{
+    background-color: #3a3a3a;
+    transform: translateY(-2px);
+}
+
+button:active
+{
+    transform: translateY(2px);
+    background-color: #1f1f1f;
+}
+
+
+.Button-Zero
+{
+    
+    grid-column: 1 / 3;
+    width: 120px;
+}
+.Button-Plus
+{
+    grid-row: span 2;
+    height: 78px;
+   
+}
+
+.Button-Equals
+{
+     grid-row: span 3; 
+     height: 78px;
+     margin-top: -18px;
+}
+
+.Button-Equals:hover
+{
+    background-color: #ffb733;
+}
+
+.Button-Equals:active
+{
+    background-color: #e69500;
+}
+
+.Button-Equals,
+.Button-Plus {
+    align-self: stretch;
+}
+
+.Fullclear,.clear
+{
+    background-color: rgb(199, 199, 199);
+    color: white;    
+}
+
+.OPDiv,.OPMul,.OPMinus,.Button-Plus,.Button-Equals
+{
+    background-color: rgb(39, 196, 240);
+    color: white;
+}

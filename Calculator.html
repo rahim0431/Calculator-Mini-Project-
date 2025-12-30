@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Calculator</title>
+        <link rel="stylesheet" href="Calculator.css">
+        
+    </head>
+    <body>
+       
+        <div class="Main">
+            <div class="Answer-Screen">
+
+            </div>
+            <div class="Typing-Screen">
+                <button class="Fullclear" onclick="
+                  calculation = '';
+                  displayCalculation();
+                  localStorage.setItem('calculation',calculation);  
+                ">AC</button>
+
+                <button class="clear" onclick="
+                  calculation = calculation.slice(0,-1);
+                  displayCalculation();
+                  localStorage.setItem('calculation',calculation);
+                ">⌫</button>
+
+                <button class="OPDiv" onclick="updateCalculation('/')">/</button>
+                <button class="OPMul" onclick="updateCalculation('*')">*</button>
+                <button class="seven" onclick="updateCalculation('7')">7</button>
+                <button class="eight" onclick="updateCalculation('8')"> 8</button>
+
+                <button onclick="updateCalculation('9')">9</button>
+                <button class="OPMinus" onclick="updateCalculation('-')">-</button>
+            
+                <button onclick="updateCalculation('4')">4</button>
+                <button onclick="updateCalculation('5')">5</button>
+                <button onclick="updateCalculation('6')">6</button>
+                <button class="Button-Plus" onclick="updateCalculation('+')">+</button>
+                
+                <button onclick="updateCalculation('1')">1</button>
+                <button onclick="updateCalculation('2')">2</button>
+                <button onclick="updateCalculation('3')">3</button>
+
+                <button class="Button-Zero" onclick="updateCalculation('0')">0</button>
+                <button onclick="updateCalculation('.')">.</button>
+                <button class="Button-Equals" onclick="
+                  calculation = eval(calculation);
+                  displayCalculation();
+                  localStorage.setItem('calculation','calculation');
+                ">=</button>
+            </div>
+        </div>
+         <script src="Calculator.js"></script>
+    </body>
+</html>
